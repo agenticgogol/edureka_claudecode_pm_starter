@@ -1,0 +1,26 @@
+{
+  "name": "claude-code-starter-skills",
+  "version": "1.0.0",
+  "description": "20 PM-focused Claude Code skills from the Claude Code in Practice course — installable via npx",
+  "bin": {
+    "claude-code-starter-skills": "./bin/install.js"
+  },
+  "files": [
+    "bin",
+    ".claude/skills"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "skills",
+    "product-manager",
+    "pm",
+    "okr",
+    "sprint",
+    "competitor-research"
+  ],
+  "license": "MIT"
+}
